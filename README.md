@@ -1,5 +1,7 @@
 # Canyon Kingfisher
 
+![Gameplay preview](media/preview.gif)
+
 A 3D flappy-style game that plays in the browser. You flap a kingfisher down a jungle river gorge and thread the gaps between carved stone columns. Touch a column or the river and the run ends.
 
 **Coded and contributed by Mohit Jain, with help from Claude.**
@@ -37,6 +39,10 @@ Your best score and best stage are saved in your browser only.
 cd src
 python3 build.py
 ```
+
+## Checks
+
+Every push and pull request runs the **Checks** workflow: the build is reproduced from `src/`, the script is parsed, the source is scanned for secrets, and a headless browser plays the game for a few seconds. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
 
