@@ -2,6 +2,10 @@
 
 A 3D flappy-style game that plays in the browser. You flap a kingfisher down a jungle river gorge and thread the gaps between carved stone columns. Touch a column or the river and the run ends.
 
+**Coded and contributed by Mohit Jain, with help from Claude.**
+
+Trailer: [media/canyon-kingfisher-trailer.mp4](media/canyon-kingfisher-trailer.mp4)
+
 The whole game is one file, `index.html`. Open it in a current browser, or host the repo with GitHub Pages.
 
 ## How to play
@@ -38,7 +42,7 @@ python3 build.py
 
 - Built with [three.js](https://threejs.org/) r128 (MIT licence), loaded from a CDN.
 - Fonts: Fraunces and Outfit from Google Fonts (SIL Open Font Licence).
-- The game was written with Claude.
+- Coded and contributed by Mohit Jain, with help from Claude (Anthropic).
 
 ## Licence
 
