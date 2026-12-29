@@ -14,7 +14,10 @@ The whole game is one file, `index.html`. Open it in a current browser, or host 
 | Graphics quality | G |
 | Sound | M |
 
-Your best score is saved in your browser only.
+- Every 5 gates in a row earns a barrel roll.
+- Every 10 gates opens a new stage: a little faster, a tighter gap, a new colour mood, and one wider gate to catch your breath.
+
+Your best score and best stage are saved in your browser only.
 
 ## Design notes
 
@@ -24,7 +27,12 @@ Your best score is saved in your browser only.
 
 ## Building from source
 
-`src/head.html` holds the page and styles, `src/a.js` and `src/b.js` the game. To rebuild `index.html`, run `python3 src/build.py` and check the paths at the top of that script first.
+`src/head.html` holds the page and styles, `src/a.js` the gorge, `src/b1.js` the columns, `src/bird.js` the kingfisher and `src/b2.js` the game logic. To rebuild `index.html`:
+
+```
+cd src
+python3 build.py
+```
 
 ## Credits
 
